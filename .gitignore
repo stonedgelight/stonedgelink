@@ -1,0 +1,18 @@
+# Chave de assinatura: nunca entra no repositório.
+# Por omissão o build.sh guarda-a em ~/.android/, fora da pasta do projeto.
+*.jks
+*.keystore
+*.p12
+
+# APK e assinaturas
+*.apk
+*.idsig
+
+# Saída da compilação (build/ é a pasta por omissão do build.sh)
+build/
+out/
+gen/
+classes/
+dex/
+res.zip
+sources.txt

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF031236</color>
+    <style name="Theme.Stonedge" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">#FF020B2E</item>
+        <item name="android:navigationBarColor">#FF04205C</item>
+        <item name="android:colorAccent">#FF00E5FF</item>
+        <item name="android:colorPrimary">#FF2F7BFF</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
